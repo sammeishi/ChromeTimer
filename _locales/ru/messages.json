@@ -1,0 +1,101 @@
+{
+  "language": {
+    "message": "ru"
+  },
+  "extension_name": {
+    "message": "Таймер обратного отсчета"
+  },
+  "extension_description": {
+    "message": "Простой таймер обратного отсчета"
+  },
+  "action_default_title": {
+    "message": "Обратный отсчет"
+  },
+  "repeat": {
+    "message": "Повторить"
+  },
+  "pause": {
+    "message": "Пауза"
+  },
+  "continue": {
+    "message": "Продолжить"
+  },
+  "cancel": {
+    "message": "Отмена"
+  },
+  "set": {
+    "message": "Настройки"
+  },
+  "hour": {
+    "message": " Час"
+  },
+  "minute": {
+    "message": " мин"
+  },
+  "second": {
+    "message": " сек"
+  },
+  "back": {
+    "message": "Назад"
+  },
+  "options": {
+    "message": "Параметры"
+  },
+  "add": {
+    "message": "Добавить"
+  },
+  "notification": {
+    "message": "Уведомления"
+  },
+  "notification_bar_title": {
+    "message": "Уведомление"
+  },
+  "sound": {
+    "message": "звук"
+  },
+  "sound_": {
+    "message": "Звук "
+  },
+  "new_tab_text": {
+    "message": "Веб-окно"
+  },
+  "bar_text": {
+    "message": "ПУБ"
+  },
+  "sound_desc": {
+    "message": "Контроль доступа к браузеру, звуковые уведомления активны только в новой вкладке"
+  },
+  "countdown_has_ended": {
+    "message": "Обратный отсчет 1 минута завершен"
+  },
+  "time_replace": {
+    "message": "1 минута"
+  },
+  "timeout_reminder": {
+    "message": ", напоминание о тайм-ауте через 100 минуту"
+  },
+  "close": {
+    "message": "Закрыть"
+  },
+  "countdown_has_ended_title": {
+    "message": "Страница уведомления о завершении обратного отсчета"
+  },
+  "default_checked_time": {
+    "message": "300,600,1800,3600"
+  },
+  "none": {
+    "message": "Нет"
+  },
+  "last_end_time": {
+    "message": "Время завершения последнего обратного отсчета: "
+  },
+  "theme_mode": {
+    "message": "Тема"
+  },
+  "theme_mode_light": {
+    "message": "Светлая"
+  },
+  "theme_mode_dark": {
+    "message": "Темная"
+  }
+}

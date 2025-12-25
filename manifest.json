@@ -1,0 +1,39 @@
+{
+  "update_url": "https://clients2.google.com/service/update2/crx",
+
+  "name": "__MSG_extension_name__",
+  "description": "__MSG_extension_description__",
+  "version": "0.0.8",
+  "manifest_version": 3,
+  "default_locale": "en",
+  "permissions": ["storage", "notifications"],
+  "icons": {
+    "128": "image/icon_128.png"
+  },
+  "background": {
+    "service_worker": "js/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "html/popup.html",
+    "default_title": "__MSG_action_default_title__"
+  },
+  "commands": {
+    "minute0": {
+      "suggested_key": "Alt+0",
+      "description": "stop!"
+    },
+    "minute1": {
+      "suggested_key": "Alt+1",
+      "description": "1 minute countdown"
+    },
+    "minute2": {
+      "suggested_key": "Alt+2",
+      "description": "2 minute countdown"
+    },
+    "minute5": {
+      "suggested_key": "Alt+5",
+      "description": "5 minute countdown"
+    }
+  }
+}

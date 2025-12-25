@@ -1,0 +1,101 @@
+{
+  "language": {
+    "message": "pt_PT"
+  },
+  "extension_name": {
+    "message": "Cronómetro Regressivo"
+  },
+  "extension_description": {
+    "message": "Um temporizador regressivo simples"
+  },
+  "action_default_title": {
+    "message": "Contagem Regressiva"
+  },
+  "repeat": {
+    "message": "Repetir"
+  },
+  "pause": {
+    "message": "Pausar"
+  },
+  "continue": {
+    "message": "Continuar"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "set": {
+    "message": "Configurar"
+  },
+  "hour": {
+    "message": " h"
+  },
+  "minute": {
+    "message": " min"
+  },
+  "second": {
+    "message": " s"
+  },
+  "back": {
+    "message": "Voltar"
+  },
+  "options": {
+    "message": "Opções de Tempo"
+  },
+  "add": {
+    "message": "Adicionar"
+  },
+  "notification": {
+    "message": "Método de Notificação"
+  },
+  "notification_bar_title": {
+    "message": "Notificação"
+  },
+  "sound": {
+    "message": "Efeito Sonoro de Pop-up"
+  },
+  "sound_": {
+    "message": "Áudio "
+  },
+  "new_tab_text": {
+    "message": "Pop-up"
+  },
+  "bar_text": {
+    "message": "Barra de Notificação"
+  },
+  "sound_desc": {
+    "message": "Controle de permissões do navegador, o som só é eficaz em pop-ups"
+  },
+  "countdown_has_ended": {
+    "message": "Contagem regressiva de 1 minuto terminou"
+  },
+  "time_replace": {
+    "message": "1 minuto"
+  },
+  "timeout_reminder": {
+    "message": ", lembrete de tempo excedido após 100 minutos"
+  },
+  "close": {
+    "message": "Fechar"
+  },
+  "countdown_has_ended_title": {
+    "message": "Página de Lembrete de Fim de Contagem Regressiva"
+  },
+  "default_checked_time": {
+    "message": "300,600,1800,3600"
+  },
+  "none": {
+    "message": "Nenhum"
+  },
+  "last_end_time": {
+    "message": "Hora de fim da última contagem regressiva: "
+  },
+  "theme_mode": {
+    "message": "Tema"
+  },
+  "theme_mode_light": {
+    "message": "Claro"
+  },
+  "theme_mode_dark": {
+    "message": "Escuro"
+  }
+}

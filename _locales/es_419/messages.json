@@ -1,0 +1,101 @@
+{
+  "language": {
+    "message": "es_419"
+  },
+  "extension_name": {
+    "message": "Reloj de Cuenta Regresiva"
+  },
+  "extension_description": {
+    "message": "Un temporizador de cuenta regresiva sencillo"
+  },
+  "action_default_title": {
+    "message": "Cuenta Regresiva"
+  },
+  "repeat": {
+    "message": "Repetir"
+  },
+  "pause": {
+    "message": "Pausar"
+  },
+  "continue": {
+    "message": "Continuar"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "set": {
+    "message": "Configurar"
+  },
+  "hour": {
+    "message": " h"
+  },
+  "minute": {
+    "message": " min"
+  },
+  "second": {
+    "message": " s"
+  },
+  "back": {
+    "message": "Regresar"
+  },
+  "options": {
+    "message": "Opciones de Tiempo"
+  },
+  "add": {
+    "message": "Agregar"
+  },
+  "notification": {
+    "message": "Método de Notificación"
+  },
+  "notification_bar_title": {
+    "message": "Notificación"
+  },
+  "sound": {
+    "message": "Efecto de Sonido en Pop-up"
+  },
+  "sound_": {
+    "message": "Audio "
+  },
+  "new_tab_text": {
+    "message": "Pop-up"
+  },
+  "bar_text": {
+    "message": "Barra de Notificaciones"
+  },
+  "sound_desc": {
+    "message": "Control de permisos del navegador, el sonido solo funciona en pop-ups"
+  },
+  "countdown_has_ended": {
+    "message": "La cuenta regresiva de 1 minuto ha terminado"
+  },
+  "time_replace": {
+    "message": "1 minuto"
+  },
+  "timeout_reminder": {
+    "message": ", recordatorio de 100 minutos de tiempo excedido"
+  },
+  "close": {
+    "message": "Cerrar"
+  },
+  "countdown_has_ended_title": {
+    "message": "Página de Aviso de Fin de Cuenta Regresiva"
+  },
+  "default_checked_time": {
+    "message": "300,600,1800,3600"
+  },
+  "none": {
+    "message": "Ninguno"
+  },
+  "last_end_time": {
+    "message": "Hora de finalización de la última cuenta regresiva: "
+  },
+  "theme_mode": {
+    "message": "Tema"
+  },
+  "theme_mode_light": {
+    "message": "Claro"
+  },
+  "theme_mode_dark": {
+    "message": "Oscuro"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "language": {
+    "message": "ja"
+  },
+  "extension_name": {
+    "message": "カウントダウンタイマー"
+  },
+  "extension_description": {
+    "message": "シンプルなカウントダウンタイマー"
+  },
+  "action_default_title": {
+    "message": "カウントダウン"
+  },
+  "repeat": {
+    "message": "リピート"
+  },
+  "pause": {
+    "message": "一時停止"
+  },
+  "continue": {
+    "message": "続ける"
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "set": {
+    "message": "設定"
+  },
+  "hour": {
+    "message": "時間"
+  },
+  "minute": {
+    "message": "分"
+  },
+  "second": {
+    "message": "秒"
+  },
+  "back": {
+    "message": "戻る"
+  },
+  "options": {
+    "message": "時間オプション"
+  },
+  "add": {
+    "message": "追加"
+  },
+  "notification": {
+    "message": "通知方法"
+  },
+  "notification_bar_title": {
+    "message": "通知"
+  },
+  "sound": {
+    "message": "ポップアップ音"
+  },
+  "sound_": {
+    "message": "音声"
+  },
+  "new_tab_text": {
+    "message": "ポップアップ"
+  },
+  "bar_text": {
+    "message": "通知バー"
+  },
+  "sound_desc": {
+    "message": "ブラウザの権限制御により、音声はポップアップ時のみ有効です"
+  },
+  "countdown_has_ended": {
+    "message": "1分のカウントダウンが終了しました"
+  },
+  "time_replace": {
+    "message": "1分"
+  },
+  "timeout_reminder": {
+    "message": "、100分間のタイムアウトをリマインド"
+  },
+  "close": {
+    "message": "閉じる"
+  },
+  "countdown_has_ended_title": {
+    "message": "カウントダウン終了のリマインダーページ"
+  },
+  "default_checked_time": {
+    "message": "300,600,1800,3600"
+  },
+  "none": {
+    "message": "なし"
+  },
+  "last_end_time": {
+    "message": "前回のカウントダウン終了時刻："
+  },
+  "theme_mode": {
+    "message": "テーマ"
+  },
+  "theme_mode_light": {
+    "message": "ライト"
+  },
+  "theme_mode_dark": {
+    "message": "ダーク"
+  }
+}

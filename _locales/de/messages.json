@@ -1,0 +1,101 @@
+{
+  "language": {
+    "message": "de"
+  },
+  "extension_name": {
+    "message": "Countdown-Uhr"
+  },
+  "extension_description": {
+    "message": "Einfacher Countdown-Timer"
+  },
+  "action_default_title": {
+    "message": "Countdown"
+  },
+  "repeat": {
+    "message": "Wiederholen"
+  },
+  "pause": {
+    "message": "Pause"
+  },
+  "continue": {
+    "message": "Fortsetzen"
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "set": {
+    "message": "Einstellen"
+  },
+  "hour": {
+    "message": " Std."
+  },
+  "minute": {
+    "message": " Min."
+  },
+  "second": {
+    "message": " Sek."
+  },
+  "back": {
+    "message": "Zurück"
+  },
+  "options": {
+    "message": "Zeitoptionen"
+  },
+  "add": {
+    "message": "Hinzufügen"
+  },
+  "notification": {
+    "message": "Informieren"
+  },
+  "notification_bar_title": {
+    "message": "Benachrichtigung"
+  },
+  "sound": {
+    "message": "Popup-Soundeffekte"
+  },
+  "sound_": {
+    "message": "Ton "
+  },
+  "new_tab_text": {
+    "message": "Popup"
+  },
+  "bar_text": {
+    "message": "Benachrichtigungsleiste"
+  },
+  "sound_desc": {
+    "message": "Browserberechtigungen steuern, Soundeffekte nur im Popup aktiv"
+  },
+  "countdown_has_ended": {
+    "message": "1 Minute Countdown beendet"
+  },
+  "time_replace": {
+    "message": "1 Minute"
+  },
+  "timeout_reminder": {
+    "message": ", Erinnerung nach 100 Minuten Überschreitung"
+  },
+  "close": {
+    "message": "Schließen"
+  },
+  "countdown_has_ended_title": {
+    "message": "Seite mit Erinnerung an das Ende des Countdowns"
+  },
+  "default_checked_time": {
+    "message": "300,600,1800,3600"
+  },
+  "none": {
+    "message": "Keine"
+  },
+  "last_end_time": {
+    "message": "Letzte Countdown-Endzeit: "
+  },
+  "theme_mode": {
+    "message": "Thema"
+  },
+  "theme_mode_light": {
+    "message": "Hell"
+  },
+  "theme_mode_dark": {
+    "message": "Dunkel"
+  }
+}

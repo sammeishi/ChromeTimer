@@ -1,0 +1,101 @@
+{
+  "language": {
+    "message": "hi"
+  },
+  "extension_name": {
+    "message": "काउंटडाउन घड़ी"
+  },
+  "extension_description": {
+    "message": "एक सरल काउंटडाउन टाइमर"
+  },
+  "action_default_title": {
+    "message": "काउंटडाउन"
+  },
+  "repeat": {
+    "message": "दोहराएं"
+  },
+  "pause": {
+    "message": "रोकें"
+  },
+  "continue": {
+    "message": "जारी रखें"
+  },
+  "cancel": {
+    "message": "रद्द करें"
+  },
+  "set": {
+    "message": "सेट करें"
+  },
+  "hour": {
+    "message": " घंटा"
+  },
+  "minute": {
+    "message": " मिनट"
+  },
+  "second": {
+    "message": " सेकंड"
+  },
+  "back": {
+    "message": "वापस जाएं"
+  },
+  "options": {
+    "message": "समय विकल्प"
+  },
+  "add": {
+    "message": "जोड़ें"
+  },
+  "notification": {
+    "message": "सूचना प्रकार"
+  },
+  "notification_bar_title": {
+    "message": "सूचना"
+  },
+  "sound": {
+    "message": "पॉपअप ध्वनि"
+  },
+  "sound_": {
+    "message": "ऑडियो "
+  },
+  "new_tab_text": {
+    "message": "पॉपअप"
+  },
+  "bar_text": {
+    "message": "नोटिफिकेशन बार"
+  },
+  "sound_desc": {
+    "message": "ब्राउज़र अनुमति नियंत्रण, ध्वनि केवल पॉपअप में मान्य है"
+  },
+  "countdown_has_ended": {
+    "message": "1 मिनट काउंटडाउन समाप्त"
+  },
+  "time_replace": {
+    "message": "1 मिनट"
+  },
+  "timeout_reminder": {
+    "message": ", 100 मिनट का अतिरिक्त समय सूचना"
+  },
+  "close": {
+    "message": "बंद करें"
+  },
+  "countdown_has_ended_title": {
+    "message": "काउंटडाउन समाप्ति सूचना पृष्ठ"
+  },
+  "default_checked_time": {
+    "message": "300,600,1800,3600"
+  },
+  "none": {
+    "message": "कोई नहीं"
+  },
+  "last_end_time": {
+    "message": "अंतिम काउंटडाउन समाप्ति समय: "
+  },
+  "theme_mode": {
+    "message": "थीम"
+  },
+  "theme_mode_light": {
+    "message": "लाइट"
+  },
+  "theme_mode_dark": {
+    "message": "डार्क"
+  }
+}

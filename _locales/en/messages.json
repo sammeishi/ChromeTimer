@@ -1,0 +1,101 @@
+{
+  "language": {
+    "message": "en"
+  },
+  "extension_name": {
+    "message": "Countdown Timer"
+  },
+  "extension_description": {
+    "message": "A simple countdown timer"
+  },
+  "action_default_title": {
+    "message": "Countdown"
+  },
+  "repeat": {
+    "message": "Repeat"
+  },
+  "pause": {
+    "message": "Pause"
+  },
+  "continue": {
+    "message": "Continue"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "set": {
+    "message": "Settings"
+  },
+  "hour": {
+    "message": "h"
+  },
+  "minute": {
+    "message": "m"
+  },
+  "second": {
+    "message": "s"
+  },
+  "back": {
+    "message": "Back"
+  },
+  "options": {
+    "message": "Time Options"
+  },
+  "add": {
+    "message": "Add"
+  },
+  "notification": {
+    "message": "Notification Method"
+  },
+  "notification_bar_title": {
+    "message": "Notification"
+  },
+  "sound": {
+    "message": "Popup Sound"
+  },
+  "sound_": {
+    "message": "Sound "
+  },
+  "new_tab_text": {
+    "message": "Popup"
+  },
+  "bar_text": {
+    "message": "Notification Bar"
+  },
+  "sound_desc": {
+    "message": "Browser permission control; sound only effective in popup mode"
+  },
+  "countdown_has_ended": {
+    "message": "1-minute countdown has ended"
+  },
+  "time_replace": {
+    "message": "1-minute"
+  },
+  "timeout_reminder": {
+    "message": ", 100-minute timeout reminder"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "countdown_has_ended_title": {
+    "message": "Countdown End Reminder Page"
+  },
+  "default_checked_time": {
+    "message": "300,600,1800,3600"
+  },
+  "none": {
+    "message": "None"
+  },
+  "last_end_time": {
+    "message": "Last countdown end time: "
+  },
+  "theme_mode": {
+    "message": "Theme"
+  },
+  "theme_mode_light": {
+    "message": "Light"
+  },
+  "theme_mode_dark": {
+    "message": "Dark"
+  }
+}

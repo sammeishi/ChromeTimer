@@ -1,0 +1,101 @@
+{
+  "language": {
+    "message": "fr"
+  },
+  "extension_name": {
+    "message": "Horloge à rebours"
+  },
+  "extension_description": {
+    "message": "Un minuteur simple"
+  },
+  "action_default_title": {
+    "message": "Compte à rebours"
+  },
+  "repeat": {
+    "message": "Répéter"
+  },
+  "pause": {
+    "message": "Pause"
+  },
+  "continue": {
+    "message": "Continuer"
+  },
+  "cancel": {
+    "message": "Annuler"
+  },
+  "set": {
+    "message": "Régler"
+  },
+  "hour": {
+    "message": " h"
+  },
+  "minute": {
+    "message": " min"
+  },
+  "second": {
+    "message": " s"
+  },
+  "back": {
+    "message": "Retour"
+  },
+  "options": {
+    "message": "Options de temps"
+  },
+  "add": {
+    "message": "Ajouter"
+  },
+  "notification": {
+    "message": "Méthode de notification"
+  },
+  "notification_bar_title": {
+    "message": "Notification"
+  },
+  "sound": {
+    "message": "Effet sonore"
+  },
+  "sound_": {
+    "message": "Audio "
+  },
+  "new_tab_text": {
+    "message": "Popup"
+  },
+  "bar_text": {
+    "message": "Barre de notification"
+  },
+  "sound_desc": {
+    "message": "Contrôle des permissions du navigateur, l'effet sonore est actif uniquement dans une fenêtre popup"
+  },
+  "countdown_has_ended": {
+    "message": "Le compte à rebours de 1 minute est terminé"
+  },
+  "time_replace": {
+    "message": "1 minute"
+  },
+  "timeout_reminder": {
+    "message": ", rappel après un dépassement de 100 minutes"
+  },
+  "close": {
+    "message": "Fermer"
+  },
+  "countdown_has_ended_title": {
+    "message": "Page de rappel de fin de compte à rebours"
+  },
+  "default_checked_time": {
+    "message": "300,600,1800,3600"
+  },
+  "none": {
+    "message": "Aucun"
+  },
+  "last_end_time": {
+    "message": "Heure de fin du dernier compte à rebours : "
+  },
+  "theme_mode": {
+    "message": "Thème"
+  },
+  "theme_mode_light": {
+    "message": "Clair"
+  },
+  "theme_mode_dark": {
+    "message": "Sombre"
+  }
+}

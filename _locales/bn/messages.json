@@ -1,0 +1,101 @@
+{
+  "language": {
+    "message": "bn"
+  },
+  "extension_name": {
+    "message": "কাউন্টডাউন ঘড়ি"
+  },
+  "extension_description": {
+    "message": "সহজ কাউন্টডাউন টাইমার"
+  },
+  "action_default_title": {
+    "message": "কাউন্টডাউন"
+  },
+  "repeat": {
+    "message": "পুনরাবৃত্তি"
+  },
+  "pause": {
+    "message": "বিরতি"
+  },
+  "continue": {
+    "message": "চালিয়ে যান"
+  },
+  "cancel": {
+    "message": "বাতিল"
+  },
+  "set": {
+    "message": "সেট করুন"
+  },
+  "hour": {
+    "message": " ঘ."
+  },
+  "minute": {
+    "message": " মি."
+  },
+  "second": {
+    "message": " সে."
+  },
+  "back": {
+    "message": "ফিরে যান"
+  },
+  "options": {
+    "message": "সময় বিকল্প"
+  },
+  "add": {
+    "message": "যোগ করুন"
+  },
+  "notification": {
+    "message": "বিজ্ঞপ্তির ধরন"
+  },
+  "notification_bar_title": {
+    "message": "বিজ্ঞপ্তি"
+  },
+  "sound": {
+    "message": "পপ-আপ ধ্বনি "
+  },
+  "sound_": {
+    "message": "অডিও "
+  },
+  "new_tab_text": {
+    "message": "পপ-আপ"
+  },
+  "bar_text": {
+    "message": "নোটিফিকেশন বার"
+  },
+  "sound_desc": {
+    "message": "ব্রাউজার অনুমতি নিয়ন্ত্রণ, পপ-আপে শুধুমাত্র ধ্বনি কার্যকর"
+  },
+  "countdown_has_ended": {
+    "message": "1 মিনিট কাউন্টডাউন শেষ"
+  },
+  "time_replace": {
+    "message": "1 মিনিট"
+  },
+  "timeout_reminder": {
+    "message": "100 মিনিট অতিরিক্ত সময়ের অনুস্মারক"
+  },
+  "close": {
+    "message": "বন্ধ করুন"
+  },
+  "countdown_has_ended_title": {
+    "message": "কাউন্টডাউন শেষের অনুস্মারক পৃষ্ঠা"
+  },
+  "default_checked_time": {
+    "message": "300,600,1800,3600"
+  },
+  "none": {
+    "message": "কিছু না"
+  },
+  "last_end_time": {
+    "message": "শেষ কাউন্টডাউন শেষ হওয়ার সময়: "
+  },
+  "theme_mode": {
+    "message": "থিম"
+  },
+  "theme_mode_light": {
+    "message": "হালকা"
+  },
+  "theme_mode_dark": {
+    "message": "গাঢ়"
+  }
+}

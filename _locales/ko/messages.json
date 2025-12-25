@@ -1,0 +1,101 @@
+{
+  "language": {
+    "message": "ko"
+  },
+  "extension_name": {
+    "message": "카운트다운 시계"
+  },
+  "extension_description": {
+    "message": "간단한 카운트다운 타이머"
+  },
+  "action_default_title": {
+    "message": "카운트다운"
+  },
+  "repeat": {
+    "message": "반복"
+  },
+  "pause": {
+    "message": "일시 정지"
+  },
+  "continue": {
+    "message": "계속"
+  },
+  "cancel": {
+    "message": "취소"
+  },
+  "set": {
+    "message": "설정"
+  },
+  "hour": {
+    "message": "시간"
+  },
+  "minute": {
+    "message": "분"
+  },
+  "second": {
+    "message": "초"
+  },
+  "back": {
+    "message": "뒤로"
+  },
+  "options": {
+    "message": "시간 옵션"
+  },
+  "add": {
+    "message": "추가"
+  },
+  "notification": {
+    "message": "알림 방법"
+  },
+  "notification_bar_title": {
+    "message": "알림"
+  },
+  "sound": {
+    "message": "팝업 사운드"
+  },
+  "sound_": {
+    "message": "사운드"
+  },
+  "new_tab_text": {
+    "message": "팝업"
+  },
+  "bar_text": {
+    "message": "알림 바"
+  },
+  "sound_desc": {
+    "message": "브라우저 권한 제어, 팝업에서만 사운드 활성화"
+  },
+  "countdown_has_ended": {
+    "message": "1분 카운트다운 종료"
+  },
+  "time_replace": {
+    "message": "1분"
+  },
+  "timeout_reminder": {
+    "message": ", 100분 초과 알림"
+  },
+  "close": {
+    "message": "닫기"
+  },
+  "countdown_has_ended_title": {
+    "message": "카운트다운 종료 알림 페이지"
+  },
+  "default_checked_time": {
+    "message": "60,300,600,1800,3600"
+  },
+  "none": {
+    "message": "없음"
+  },
+  "last_end_time": {
+    "message": "마지막 카운트다운 종료 시간: "
+  },
+  "theme_mode": {
+    "message": "테마"
+  },
+  "theme_mode_light": {
+    "message": "밝은 모드"
+  },
+  "theme_mode_dark": {
+    "message": "어두운 모드"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "language": {
+    "message": "zh_CN"
+  },
+  "extension_name": {
+    "message": "倒计时"
+  },
+  "extension_description": {
+    "message": "简易的倒计时器"
+  },
+  "action_default_title": {
+    "message": "倒计时"
+  },
+  "repeat": {
+    "message": "重复"
+  },
+  "pause": {
+    "message": "暂停"
+  },
+  "continue": {
+    "message": "继续"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "set": {
+    "message": "设置"
+  },
+  "hour": {
+    "message": "小时"
+  },
+  "minute": {
+    "message": "分钟"
+  },
+  "second": {
+    "message": "秒"
+  },
+  "back": {
+    "message": "返回"
+  },
+  "options": {
+    "message": "时间选项"
+  },
+  "add": {
+    "message": "添加"
+  },
+  "notification": {
+    "message": "通知方式"
+  },
+  "notification_bar_title": {
+    "message": "通知"
+  },
+  "sound": {
+    "message": "弹窗音效"
+  },
+  "sound_": {
+    "message": "音频"
+  },
+  "new_tab_text": {
+    "message": "弹窗"
+  },
+  "bar_text": {
+    "message": "通知栏"
+  },
+  "sound_desc": {
+    "message": "浏览器权限控制，音效仅在弹窗下有效"
+  },
+  "countdown_has_ended": {
+    "message": "1分钟倒计时结束"
+  },
+  "time_replace": {
+    "message": "1分钟"
+  },
+  "timeout_reminder": {
+    "message": "，超时100分钟提醒"
+  },
+  "close": {
+    "message": "关闭"
+  },
+  "countdown_has_ended_title": {
+    "message": "倒计时结束提醒页面"
+  },
+  "default_checked_time": {
+    "message": "300,600,1800,3600"
+  },
+  "none": {
+    "message": "无"
+  },
+  "last_end_time": {
+    "message": "上次倒计时结束的时间："
+  },
+  "theme_mode": {
+    "message": "外观主题"
+  },
+  "theme_mode_light": {
+    "message": "浅色"
+  },
+  "theme_mode_dark": {
+    "message": "深色"
+  }
+}
